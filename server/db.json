@@ -1,0 +1,14 @@
+{
+  "users": [
+    { "id": 1, "email": "demo@example.com", "password": "demo12345", "name": "Демо Пользователь" },
+    { "id": 2, "email": "test@example.com", "password": "test12345", "name": "Тест Тестов" }
+  ],
+  "tasks": [
+    { "id": 1, "userId": 1, "title": "Купить продукты", "description": "Молоко, хлеб, сыр", "completed": false, "createdAt": "2026-11-20T12:00:00Z" },
+    { "id": 2, "userId": 1, "title": "Сдать практическую работу", "description": "Загрузить отчёт и ссылку на репозиторий", "completed": false, "createdAt": "2026-11-21T09:30:00Z" },
+    { "id": 3, "userId": 1, "title": "Записаться к врачу", "description": "", "completed": true, "createdAt": "2026-11-18T15:10:00Z" },
+    { "id": 4, "userId": 1, "title": "Прочитать документацию React Router", "description": "Разделы про вложенные маршруты и защиту страниц", "completed": true, "createdAt": "2026-11-19T18:45:00Z" },
+    { "id": 5, "userId": 1, "title": "Подготовить презентацию", "description": "Пять слайдов по теме SPA", "completed": false, "createdAt": "2026-11-22T11:20:00Z" },
+    { "id": 6, "userId": 2, "title": "Задача другого пользователя", "description": "Её не видно под демо-пользователем", "completed": false, "createdAt": "2026-11-22T12:00:00Z" }
+  ]
+}
